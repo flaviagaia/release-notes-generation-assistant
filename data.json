@@ -1,0 +1,9 @@
+{
+    "context": "Correção de bugs críticos de login e melhoria na performance da busca.",
+    "prs": [
+        {"id": 1, "title": "Fix login auth timeout", "body": "Resolvido erro de timeout ao tentar logar com Google."},
+        {"id": 2, "title": "Improve database index for search", "body": "Adicionado índice na tabela de produtos para busca rápida."},
+        {"id": 3, "title": "Update UI colors", "body": "Mudança cosmética no botão de checkout."},
+        {"id": 4, "title": "Fix crash on logout", "body": "App crashava ao deslogar sem conexão."}
+    ]
+}

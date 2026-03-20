@@ -1,0 +1,4 @@
+{
+    "target_ids": [1, 2, 4],
+    "expected_output": "Release notes focadas em correções críticas de acesso e busca."
+}
