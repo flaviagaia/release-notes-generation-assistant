@@ -1,7 +1,6 @@
 # Release Notes Generation Assistant
 
 Python app for release notes generation with retrieval, evaluation metrics, and interactive editing.
-
 ## PT-BR
 
 Projeto em Python para geração assistida de release notes a partir de contexto de release e pull requests, com recuperação baseada em TF-IDF, avaliação automática e interface desktop para exploração visual.
